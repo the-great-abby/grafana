@@ -1,0 +1,90 @@
+---
+description: development workflow rules - defines local dev, testing, and deployment, debugging, etc.
+alwaysApply: false
+---
+# Development Workflow Rules
+
+## Local Development
+- Use virtual environments for Python dependencies
+- Test Kubernetes manifests locally before deployment
+- Use local Docker registry for image testing
+- Implement proper logging and debugging
+
+## Testing Strategy
+- Test Grafana configuration locally
+- Validate Prometheus data source connectivity
+- Test dashboard functionality
+- Verify persistent storage behavior
+
+## Deployment Process
+- Use Helm charts for consistent deployments
+- Implement proper versioning and rollback
+- Test in staging environment when possible
+- Use GitOps practices for configuration management
+
+## Monitoring and Debugging
+- Implement comprehensive logging
+- Use kubectl for debugging and troubleshooting
+- Monitor resource usage and performance
+- Set up proper error handling and alerting
+
+## Documentation
+- Maintain up-to-date deployment guides
+- Document configuration changes
+- Create troubleshooting guides
+- Keep architecture diagrams current
+
+## Quality Assurance
+- Code review for all changes
+- Test configuration changes in isolation
+- Validate security settings
+- Performance testing for dashboards
+
+## Maintenance
+- Regular security updates
+- Backup verification
+- Performance monitoring
+- Capacity planning
+# Development Workflow Rules
+
+## Local Development
+- Use virtual environments for Python dependencies
+- Test Kubernetes manifests locally before deployment
+- Use local Docker registry for image testing
+- Implement proper logging and debugging
+
+## Testing Strategy
+- Test Grafana configuration locally
+- Validate Prometheus data source connectivity
+- Test dashboard functionality
+- Verify persistent storage behavior
+
+## Deployment Process
+- Use Helm charts for consistent deployments
+- Implement proper versioning and rollback
+- Test in staging environment when possible
+- Use GitOps practices for configuration management
+
+## Monitoring and Debugging
+- Implement comprehensive logging
+- Use kubectl for debugging and troubleshooting
+- Monitor resource usage and performance
+- Set up proper error handling and alerting
+
+## Documentation
+- Maintain up-to-date deployment guides
+- Document configuration changes
+- Create troubleshooting guides
+- Keep architecture diagrams current
+
+## Quality Assurance
+- Code review for all changes
+- Test configuration changes in isolation
+- Validate security settings
+- Performance testing for dashboards
+
+## Maintenance
+- Regular security updates
+- Backup verification
+- Performance monitoring
+- Capacity planning

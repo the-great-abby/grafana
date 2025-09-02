@@ -1,0 +1,79 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: grafana-datasources
+  namespace: grafana
+  labels:
+    app: grafana
+    component: datasources
+data:
+  prometheus.yaml: |
+    apiVersion: 1
+    
+    datasources:
+      - name: Prometheus
+        type: prometheus
+        access: proxy
+        url: http://prometheus:9090
+        isDefault: true
+        editable: true
+        jsonData:
+          timeInterval: "15s"
+          queryTimeout: "60s"
+          httpMethod: "POST"
+        secureJsonData: {}
+      - name: Ollama-Prometheus
+        type: prometheus
+        access: proxy
+        url: http://ollama-controller-api-service.ollama-controller.svc.cluster.local:12001
+        isDefault: false
+        editable: true
+        jsonData:
+          timeInterval: "15s"
+          queryTimeout: "60s"
+          httpMethod: "POST"
+        secureJsonData: {}
+      - name: Trading-System-Prometheus
+        type: prometheus
+        access: proxy
+        url: http://prometheus.trading-system.svc.cluster.local:11190
+        isDefault: false
+        editable: true
+        jsonData:
+          timeInterval: "15s"
+          queryTimeout: "60s"
+          httpMethod: "POST"
+        secureJsonData: {}
+      - name: Infrastructure-Metrics-Collector
+        type: prometheus
+        access: proxy
+        url: http://infrastructure-metrics-collector.trading-system.svc.cluster.local:11103
+        isDefault: false
+        editable: true
+        jsonData:
+          timeInterval: "15s"
+          queryTimeout: "60s"
+          httpMethod: "POST"
+        secureJsonData: {}
+      - name: Metrics-Test-Service
+        type: prometheus
+        access: proxy
+        url: http://metrics-test-service.trading-system.svc.cluster.local:11100
+        isDefault: false
+        editable: true
+        jsonData:
+          timeInterval: "15s"
+          queryTimeout: "60s"
+          httpMethod: "POST"
+        secureJsonData: {}
+      - name: Postgres-Monitoring
+        type: prometheus
+        access: proxy
+        url: http://postgres-monitoring.postgres-infra.svc.cluster.local:9090
+        isDefault: false
+        editable: true
+        jsonData:
+          timeInterval: "15s"
+          queryTimeout: "60s"
+          httpMethod: "POST"
+        secureJsonData: {}

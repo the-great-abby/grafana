@@ -1,0 +1,92 @@
+---
+description: contains grafana configuration rules, dashboard management, and prometheus integration
+alwaysApply: false
+---
+# Grafana Configuration Rules
+
+## Core Settings
+- **Admin User**: admin/admin initially
+- **Port**: 3000 (internal)
+- **External Port**: 14000-14500 range
+- **Data Sources**: Prometheus primary, extensible for future sources
+- **Authentication**: Basic auth initially, OAuth planned for future
+
+## Dashboard Management
+- Store dashboards in persistent storage
+- Use JSON format for dashboard definitions
+- Implement dashboard versioning and backup
+- Create reusable dashboard templates
+
+## Prometheus Integration
+- Configure Prometheus as primary data source
+- Use service discovery for Prometheus endpoints
+- Implement proper authentication if required
+- Set appropriate query timeouts and limits
+
+## Storage Configuration
+- **Grafana Database**: SQLite (default) or PostgreSQL for production
+- **Dashboard Storage**: File-based in persistent volume
+- **Plugin Storage**: Persistent volume for custom plugins
+- **Backup Strategy**: Regular exports of dashboards and configurations
+
+## Performance Optimization
+- Enable dashboard caching
+- Configure appropriate query timeouts
+- Use data source query caching
+- Optimize dashboard queries for performance
+
+## Monitoring and Alerting
+- Self-monitoring of Grafana instance
+- Basic health checks and metrics
+- Future: Integration with cluster monitoring
+- Future: Discord notification system
+
+## Security Settings
+- Disable anonymous access
+- Implement proper CORS policies
+- Use HTTPS in production
+- Regular security updates
+# Grafana Configuration Rules
+
+## Core Settings
+- **Admin User**: admin/admin initially
+- **Port**: 3000 (internal)
+- **External Port**: 14000-14500 range
+- **Data Sources**: Prometheus primary, extensible for future sources
+- **Authentication**: Basic auth initially, OAuth planned for future
+
+## Dashboard Management
+- Store dashboards in persistent storage
+- Use JSON format for dashboard definitions
+- Implement dashboard versioning and backup
+- Create reusable dashboard templates
+
+## Prometheus Integration
+- Configure Prometheus as primary data source
+- Use service discovery for Prometheus endpoints
+- Implement proper authentication if required
+- Set appropriate query timeouts and limits
+
+## Storage Configuration
+- **Grafana Database**: SQLite (default) or PostgreSQL for production
+- **Dashboard Storage**: File-based in persistent volume
+- **Plugin Storage**: Persistent volume for custom plugins
+- **Backup Strategy**: Regular exports of dashboards and configurations
+
+## Performance Optimization
+- Enable dashboard caching
+- Configure appropriate query timeouts
+- Use data source query caching
+- Optimize dashboard queries for performance
+
+## Monitoring and Alerting
+- Self-monitoring of Grafana instance
+- Basic health checks and metrics
+- Future: Integration with cluster monitoring
+- Future: Discord notification system
+
+## Security Settings
+- Disable anonymous access
+- Implement proper CORS policies
+- Use HTTPS in production
+- Regular security updates

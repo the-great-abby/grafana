@@ -1,0 +1,71 @@
+---
+description: Project goals, architecture, and constraints
+alwaysApply: false
+---
+# Grafana Project Overview
+
+## Project Goals
+Establish a single, stable Grafana instance in Kubernetes to provide centralized dashboard access to Prometheus metrics from other cluster systems.
+
+## Architecture
+- Single Grafana pod (1 replica max) for stability
+- Persistent storage for dashboards and configurations
+- Prometheus data source integration
+- Kubernetes-native deployment
+- Resource-constrained design
+
+## Constraints
+- **Resource Limits**: 1 replica maximum due to resource constraints
+- **Port Range**: 14000-14500 for service access
+- **Namespace**: `grafana`
+- **Storage**: Persistent storage required for dashboards/configs
+- **Authentication**: Admin access (admin:admin) initially
+- **Data Sources**: Prometheus only initially
+
+## Success Criteria
+- Stable Grafana instance accessible within cluster
+- Persistent dashboard storage
+- Prometheus metrics visualization
+- Resource-efficient operation
+- Easy maintenance and updates
+
+## Future Enhancements
+- Additional data sources (Loki for logs, Tempo for traces)
+- OAuth authentication setup
+- Alerting system with Discord notifications
+- External access configuration
+- Advanced dashboard templates
+
+# Grafana Project Overview
+
+## Project Goals
+Establish a single, stable Grafana instance in Kubernetes to provide centralized dashboard access to Prometheus metrics from other cluster systems.
+
+## Architecture
+- Single Grafana pod (1 replica max) for stability
+- Persistent storage for dashboards and configurations
+- Prometheus data source integration
+- Kubernetes-native deployment
+- Resource-constrained design
+
+## Constraints
+- **Resource Limits**: 1 replica maximum due to resource constraints
+- **Port Range**: 14000-14500 for service access
+- **Namespace**: `grafana`
+- **Storage**: Persistent storage required for dashboards/configs
+- **Authentication**: Admin access (admin:admin) initially
+- **Data Sources**: Prometheus only initially
+
+## Success Criteria
+- Stable Grafana instance accessible within cluster
+- Persistent dashboard storage
+- Prometheus metrics visualization
+- Resource-efficient operation
+- Easy maintenance and updates
+
+## Future Enhancements
+- Additional data sources (Loki for logs, Tempo for traces)
+- OAuth authentication setup
+- Alerting system with Discord notifications
+- External access configuration
+- Advanced dashboard templates

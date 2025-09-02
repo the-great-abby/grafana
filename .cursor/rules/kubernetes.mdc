@@ -1,0 +1,76 @@
+---
+description: Kubernetes deployment patterns and preferences
+alwaysApply: false
+---
+# Kubernetes Rules
+
+## Deployment Patterns
+- Use single replica deployments for resource-constrained environments
+- Implement persistent storage for critical data
+- Use ConfigMaps and Secrets for configuration management
+- Follow Kubernetes best practices for resource limits and requests
+
+## Namespace Strategy
+- Deploy in dedicated `grafana` namespace
+- Use namespace isolation for security and organization
+- Consider resource quotas for the namespace
+
+## Storage Strategy
+- Use PersistentVolumeClaims for dashboard and configuration storage
+- Prefer dynamic provisioning via StorageClass when available
+- Fallback to local storage or NFS for development environments
+- Ensure storage persistence across pod restarts
+
+## Resource Management
+- Set appropriate CPU and memory limits
+- Use resource requests to ensure scheduling
+- Monitor resource usage and adjust as needed
+- Implement horizontal pod autoscaling only when necessary
+
+## Service Configuration
+- Use ClusterIP for internal cluster access
+- Configure appropriate port ranges (14000-14500)
+- Use NodePort or LoadBalancer only when external access is required
+- Implement proper health checks and readiness probes
+
+## Security Considerations
+- Use RBAC for access control
+- Implement network policies for traffic isolation
+- Use secrets for sensitive configuration
+- Regular security updates and vulnerability scanning
+# Kubernetes Rules
+
+## Deployment Patterns
+- Use single replica deployments for resource-constrained environments
+- Implement persistent storage for critical data
+- Use ConfigMaps and Secrets for configuration management
+- Follow Kubernetes best practices for resource limits and requests
+
+## Namespace Strategy
+- Deploy in dedicated `grafana` namespace
+- Use namespace isolation for security and organization
+- Consider resource quotas for the namespace
+
+## Storage Strategy
+- Use PersistentVolumeClaims for dashboard and configuration storage
+- Prefer dynamic provisioning via StorageClass when available
+- Fallback to local storage or NFS for development environments
+- Ensure storage persistence across pod restarts
+
+## Resource Management
+- Set appropriate CPU and memory limits
+- Use resource requests to ensure scheduling
+- Monitor resource usage and adjust as needed
+- Implement horizontal pod autoscaling only when necessary
+
+## Service Configuration
+- Use ClusterIP for internal cluster access
+- Configure appropriate port ranges (14000-14500)
+- Use NodePort or LoadBalancer only when external access is required
+- Implement proper health checks and readiness probes
+
+## Security Considerations
+- Use RBAC for access control
+- Implement network policies for traffic isolation
+- Use secrets for sensitive configuration
+- Regular security updates and vulnerability scanning

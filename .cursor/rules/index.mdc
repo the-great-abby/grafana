@@ -1,0 +1,32 @@
+description:
+globs:
+alwaysApply: true
+---
+
+# Grafana Project Rules Index
+
+This file is always included and contains references to all other .mdc files in the system.
+
+## Core Rules
+- [Project Overview](./project-overview.mdc) - Project goals, architecture, and constraints
+- [Kubernetes Rules](./kubernetes.mdc) - Kubernetes deployment patterns and preferences
+- [Grafana Configuration](./grafana-config.mdc) - Grafana-specific settings and dashboards
+- [Development Workflow](./development.mdc) - Local development and testing procedures
+
+## Project Context
+This project sets up a single Grafana instance in a Kubernetes cluster to provide stable dashboard access to Prometheus metrics from other systems in the cluster.
+
+## Key Constraints
+- Resource constrained: 1 replica maximum
+- Port range: 14000-14500
+- Namespace: grafana
+- Single instance for stability
+- Persistent storage for dashboards/configs
+- Admin access (admin:admin) initially
+- Focus on Prometheus data source initially
+
+## Future Considerations
+- Additional data sources (Loki, Tempo)
+- Authentication (OAuth setup)
+- Alerting system
+- External access configuration
